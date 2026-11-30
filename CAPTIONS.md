@@ -588,7 +588,7 @@ Haro entero al otro lado de la ventana.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Rioja #Haro #CasaCompleta #LuxuryRental #TravelSpain #LaRioja
 
-## 229 SURROUNDINGS POSTS
+## 231 SURROUNDINGS POSTS
 
 *Posts del entorno — Haro, La Rioja, Ruta Norte, bodegas, vendimia. Se intercalan 1 de cada 2 con los POSTS del palacio. Imágenes del blog de palaciodemanzanos.com (mismo fotógrafo, mismo estilo).*
 
@@ -2014,6 +2014,21 @@ Es uno de los postres de siempre en La Rioja, con canela y un poco de azúcar.
 El final perfecto para una cena larga con el grupo.
 Reserva en el link de la bio.
 #PalacioDeManzanos #PerasAlVino #PostresTipicos #GastronomiaRiojana #VinoDeRioja #Haro #LaRioja #CocinaRiojana
+
+### s145 · Cardo blanco de Navidad (`s145-cardo-navidad.jpg`)
+Pencas blancas de cardo sobre arpillera: la verdura que anuncia la Navidad. 🌿
+En La Rioja se limpia con paciencia y se sirve con salsa de almendras.
+Un plato de invierno para una mesa larga, con un buen Rioja al lado.
+Reserva en el link de la bio.
+Foto: Paola Sucato, Wikimedia Commons, CC BY 2.0, recortada.
+#PalacioDeManzanos #Cardo #NavidadEnLaRioja #GastronomiaRiojana #CocinaRiojana #Haro #LaRioja #EscapadaGastronomica
+
+### s146 · Palabras de bodega (`s146-palabras-bodega.jpg`)
+Barricas de roble apiladas bajo tierra, junto a un muro de piedra. 🛢️
+Calado, trasiego, lías: palabras que cobran sentido cuando visitas una bodega.
+En Haro puedes aprenderlas a un paseo del Palacio, copa en mano.
+Reserva en el link de la bio.
+#PalacioDeManzanos #Calados #Barricas #VinoDeRioja #Haro #LaRioja #Enoturismo #BodegasDeRioja
 
 ## 243 STORIES
 
