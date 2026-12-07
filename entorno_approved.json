@@ -1,7 +1,7 @@
 {
   "_doc": "Lista blanca de tarjetas de ENTORNO verificadas visualmente. El motor (daily_engine.py) SOLO publica del pool de entorno lo que este aqui: fail-closed. Regla de Victor 2026-08-27: si la tarjeta ensena un espacio del alojamiento (salon, habitacion, bano, cocina, comedor, spa) la foto tiene que ser DEL PALACIO; de banco o del blog solo puede venir el ENTORNO (vinedos, bodegas, calados, Haro, Ruta Norte, vendimia, gastronomia, paisaje).",
   "_como_anadir": "ABRE la imagen y miralA. Solo si es entorno real, sin edificio ajeno que pueda confundirse con el Palacio, sin marca de terceros y sin mentir la geografia, anade su nombre a 'approved'.",
-  "revisado": "2026-11-30",
+  "revisado": "2026-12-07",
   "approved": [
     "px-atardecer-vinedo.jpg",
     "px-barricas.jpg",
@@ -331,7 +331,10 @@
     "s143-salinas-anana.jpg",
     "s144-peras-al-vino.jpg",
     "s145-cardo-navidad.jpg",
-    "s146-palabras-bodega.jpg"
+    "s146-palabras-bodega.jpg",
+    "s147-arnedillo-pozas.jpg",
+    "s148-alfareria-torno.jpg",
+    "s149-trufa-negra.jpg"
   ],
   "blocked": {
     "s19-coste-por-persona.jpg": "Salon con escalera de caracol de OTRO edificio. Es el post del 27-ago-2026 que dio origen a esta regla.",
@@ -364,7 +367,10 @@
     "blog:vino-rioja-cena-navidad-brindis-copas-tinto.jpg": "No convertida (16-nov-2026): brindis en comedor interior con sillas y velas de otro edificio; se leeria como el Palacio. Ya existe s131 brindis.",
     "blog:curso-cata-vino-rioja-grupo-sumiller-clase.jpg": "No convertida (23-nov-2026): sala de cata interior de otro edificio (paredes paneladas, mesa puesta); con el sello se leeria como el Palacio.",
     "blog:decantar-vino-rioja-decantador-cena.jpg": "No convertida (30-nov-2026): mesa puesta dentro de un edificio ajeno (pared panelada, vela, botellas); con el sello se leeria como el Palacio.",
-    "blog:poda-vinedo-rioja-invierno-escarcha.jpg": "No convertida (30-nov-2026): foto de Pexels con pueblo de tejados inclinados y espaldera alta de aspecto centroeuropeo; no se puede verificar que sea Rioja."
+    "blog:poda-vinedo-rioja-invierno-escarcha.jpg": "No convertida (30-nov-2026): foto de Pexels con pueblo de tejados inclinados y espaldera alta de aspecto centroeuropeo; no se puede verificar que sea Rioja.",
+    "blog:monasterio-canas-claustro-cisterciense-invierno.jpg": "No convertida (07-dic-2026): claustro con patio de otro edificio (monumento identificable); con el sello podria leerse como el Palacio. Ademas CC BY 2.5, exige credito.",
+    "blog:madrid-haro-escapada-vinedo-otono-camino-rioja.jpg": "No convertida (07-dic-2026): foto de banco con colinas y olivar de aspecto italiano; no se puede verificar que sea Rioja.",
+    "blog:bodegas-abiertas-navidad-rioja-calado-barricas.jpg": "No convertida (07-dic-2026): bodega de ladrillo con carteles de aspecto franco-belga (Pexels, imagen ilustrativa); no se puede verificar que sea Rioja."
   },
   "notes": {
     "2026-09-17": "Anadidas 98 tarjetas de entorno de Pexels (54 posts + 44 stories) revisadas una a una, mas las 6 stories px-st-* que ya existian y hasta hoy no pasaban por esta lista."

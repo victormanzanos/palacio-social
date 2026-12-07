@@ -588,7 +588,7 @@ Haro entero al otro lado de la ventana.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Rioja #Haro #CasaCompleta #LuxuryRental #TravelSpain #LaRioja
 
-## 231 SURROUNDINGS POSTS
+## 234 SURROUNDINGS POSTS
 
 *Posts del entorno — Haro, La Rioja, Ruta Norte, bodegas, vendimia. Se intercalan 1 de cada 2 con los POSTS del palacio. Imágenes del blog de palaciodemanzanos.com (mismo fotógrafo, mismo estilo).*
 
@@ -2029,6 +2029,27 @@ Calado, trasiego, lías: palabras que cobran sentido cuando visitas una bodega.
 En Haro puedes aprenderlas a un paseo del Palacio, copa en mano.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Calados #Barricas #VinoDeRioja #Haro #LaRioja #Enoturismo #BodegasDeRioja
+
+### s147 · Pozas de Arnedillo (`s147-arnedillo-pozas.jpg`)
+Agua caliente junto al río Cidacos, en pleno invierno. ♨️
+Las pozas de piedra de Arnedillo brotan de la tierra y se disfrutan al aire libre.
+Están a cerca de hora y media de Haro: una excursión de día para volver a cenar con calma.
+Reserva en el link de la bio.
+#PalacioDeManzanos #Arnedillo #LaRioja #PozasTermales #EscapadaDeInvierno #Haro #TurismoRural #RiojaTurismo
+
+### s148 · Alfarería de Navarrete (`s148-alfareria-torno.jpg`)
+El barro gira y en las manos aparece la forma. 🏺
+Navarrete mantiene viva su tradición alfarera, a media hora de Haro.
+Una mañana de talleres y casco antiguo (conviene llamar antes para visitar el torno).
+Reserva en el link de la bio.
+#PalacioDeManzanos #Navarrete #Alfareria #LaRioja #HechoAMano #Haro #CaminoDeSantiago #RiojaTurismo
+
+### s149 · Temporada de trufa negra (`s149-trufa-negra.jpg`)
+Láminas de trufa negra sobre el plato caliente. 🖤
+La trufa de invierno se recoge desde mediados de noviembre hasta marzo.
+Su mejor momento llega entre finales de diciembre y febrero, ideal para un fin de semana gastronómico en La Rioja.
+Reserva en el link de la bio.
+#PalacioDeManzanos #TrufaNegra #LaRioja #GastronomiaRiojana #Haro #Enoturismo #Rioja #CocinaDeInvierno
 
 ## 243 STORIES
 
