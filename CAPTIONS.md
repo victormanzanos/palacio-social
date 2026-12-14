@@ -588,7 +588,7 @@ Haro entero al otro lado de la ventana.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Rioja #Haro #CasaCompleta #LuxuryRental #TravelSpain #LaRioja
 
-## 234 SURROUNDINGS POSTS
+## 236 SURROUNDINGS POSTS
 
 *Posts del entorno — Haro, La Rioja, Ruta Norte, bodegas, vendimia. Se intercalan 1 de cada 2 con los POSTS del palacio. Imágenes del blog de palaciodemanzanos.com (mismo fotógrafo, mismo estilo).*
 
@@ -2050,6 +2050,20 @@ La trufa de invierno se recoge desde mediados de noviembre hasta marzo.
 Su mejor momento llega entre finales de diciembre y febrero, ideal para un fin de semana gastronómico en La Rioja.
 Reserva en el link de la bio.
 #PalacioDeManzanos #TrufaNegra #LaRioja #GastronomiaRiojana #Haro #Enoturismo #Rioja #CocinaDeInvierno
+
+### s150 · Catedral de Calahorra (`s150-calahorra-catedral.jpg`)
+Catedral de Santa María, en Calahorra: fachada barroca y torre de ladrillo en plena Rioja Baja. 🏛️
+A poco más de una hora del Palacio, una escapada perfecta para un día de ruta entre historia y buen comer.
+Te la organizamos con comida en un asador de la zona.
+Reserva en el link de la bio.
+#PalacioDeManzanos #Calahorra #LaRioja #Rioja #CatedralDeCalahorra #TurismoCultural #EscapadaRioja #Haro
+
+### s151 · Cordero lechal asado (`s151-cordero-lechal.jpg`)
+Chuletillas de cordero lechal, asadas a la brasa y servidas sobre pizarra. 🔥
+La Rioja en invierno sabe a cordero y a sarmiento, y con un Rioja de crianza no hay mesa que no mejore.
+Te recomendamos asadores de Haro y alrededores.
+Reserva en el link de la bio.
+#PalacioDeManzanos #CorderoLechal #GastronomiaRiojana #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
 
 ## 243 STORIES
 
