@@ -588,7 +588,7 @@ Haro entero al otro lado de la ventana.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Rioja #Haro #CasaCompleta #LuxuryRental #TravelSpain #LaRioja
 
-## 236 SURROUNDINGS POSTS
+## 239 SURROUNDINGS POSTS
 
 *Posts del entorno — Haro, La Rioja, Ruta Norte, bodegas, vendimia. Se intercalan 1 de cada 2 con los POSTS del palacio. Imágenes del blog de palaciodemanzanos.com (mismo fotógrafo, mismo estilo).*
 
@@ -2064,6 +2064,27 @@ La Rioja en invierno sabe a cordero y a sarmiento, y con un Rioja de crianza no 
 Te recomendamos asadores de Haro y alrededores.
 Reserva en el link de la bio.
 #PalacioDeManzanos #CorderoLechal #GastronomiaRiojana #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s152 · Hogueras de San Antón (`s152-hogueras-san-anton.jpg`)
+Una noche de enero, una hoguera enorme y todo el barrio alrededor. 🔥
+En La Rioja, San Antón se celebra con fuego, vecinos y buen vino.
+Una tradición que se vive en los pueblos de la zona, a pocos minutos de Haro.
+Reserva en el link de la bio.
+#PalacioDeManzanos #SanAnton #TradicionesRiojanas #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s153 · Menestra riojana (`s153-menestra-riojana.jpg`)
+Menestra riojana: verdura de la huerta, guisante, alcachofa y huevo duro. 🥬
+Un plato humilde y de temporada que en La Rioja se cocina con orgullo.
+Te recomendamos dónde probarla en Haro y alrededores.
+Reserva en el link de la bio.
+#PalacioDeManzanos #MenestraRiojana #GastronomiaRiojana #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s154 · Pinchos del Carnaval del Vino (`s154-pinchos-carnaval-vino.jpg`)
+Pinchos, una copa y la barra de un bar de Haro. 🍢
+Durante el Carnaval del Vino, el tapeo es parte de la fiesta.
+Una excusa más para recorrer las calles del casco antiguo.
+Reserva en el link de la bio.
+#PalacioDeManzanos #Pinchos #CarnavalDelVino #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
 
 ## 243 STORIES
 
