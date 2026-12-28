@@ -588,7 +588,7 @@ Haro entero al otro lado de la ventana.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Rioja #Haro #CasaCompleta #LuxuryRental #TravelSpain #LaRioja
 
-## 239 SURROUNDINGS POSTS
+## 242 SURROUNDINGS POSTS
 
 *Posts del entorno — Haro, La Rioja, Ruta Norte, bodegas, vendimia. Se intercalan 1 de cada 2 con los POSTS del palacio. Imágenes del blog de palaciodemanzanos.com (mismo fotógrafo, mismo estilo).*
 
@@ -2085,6 +2085,27 @@ Durante el Carnaval del Vino, el tapeo es parte de la fiesta.
 Una excusa más para recorrer las calles del casco antiguo.
 Reserva en el link de la bio.
 #PalacioDeManzanos #Pinchos #CarnavalDelVino #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s155 · Descorchar sin prisa (`s155-descorchar-corcho.jpg`)
+El primer gesto de una buena mesa: descorchar sin prisa. 🍷
+Un sacacorchos, un corcho que sale entero y el olor que anuncia lo que viene.
+Antes de servir, huele el corcho: te cuenta más de lo que parece.
+Reserva en el link de la bio.
+#PalacioDeManzanos #VinoRioja #Descorchar #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s156 · Copa de tinto en Navidad (`s156-copa-navidad-bokeh.jpg`)
+Una copa de tinto y las luces del árbol al fondo. 🎄
+En Navidad, el vino de Rioja pide poca cosa: una buena copa y buena compañía.
+Brindar despacio también es una forma de celebrar.
+Reserva en el link de la bio.
+#PalacioDeManzanos #NavidadEnRioja #VinoTinto #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
+
+### s157 · Espumoso de Nochevieja (`s157-espumoso-nochevieja.jpg`)
+Tres botellas de espumoso y las luces de la última noche del año. 🥂
+Abrirlas bien es todo un arte: botella inclinada, giro suave y un suspiro en lugar de un estallido.
+Feliz entrada de año desde Haro.
+Reserva en el link de la bio.
+#PalacioDeManzanos #Nochevieja #Espumoso #Haro #LaRioja #Rioja #EnoturismoLujo #WineCountry
 
 ## 243 STORIES
 
